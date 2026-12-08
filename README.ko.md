@@ -38,7 +38,7 @@ Mission Planner, [UAV Log Viewer](https://plot.ardupilot.org), MAVExplorer 같�
 
 ## 설치
 
-Python 3.9 이상이 필요합니다.
+Python 3.11 이상이 필요합니다.
 
 ```bash
 pip install git+https://github.com/davinci-air/tlogcheck.git

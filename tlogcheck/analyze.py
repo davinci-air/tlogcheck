@@ -251,7 +251,7 @@ def _event_findings(session: Session, flights: List[Flight]) -> List[Finding]:
                 title_en=rule.title_en,
                 title_ko=rule.title_ko,
                 detail_en=f"{_plural(len(times), 'message')} ({_span(times)}){where_en}.",
-                detail_ko=f"{len(times)}회({_span(times, "~")}){where_ko}.",
+                detail_ko=f"{len(times)}회({_span(times, '~')}){where_ko}.",
                 check_en=rule.check_en,
                 check_ko=rule.check_ko,
                 count=len(times),

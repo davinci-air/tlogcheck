@@ -9,7 +9,7 @@ description = "Turn MAVLink telemetry logs (.tlog) into a field-ready preflight 
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Sunwoo Lee" }]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 dependencies = ["pymavlink>=2.4.30"]
 keywords = ["mavlink", "ardupilot", "drone", "uav", "tlog", "telemetry", "preflight", "log-analysis"]
 classifiers = [

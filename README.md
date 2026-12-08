@@ -41,7 +41,7 @@ Outputs: terminal summary, single-file HTML report (works offline; shows an Open
 
 ## Install
 
-Requires Python 3.9+.
+Requires Python 3.11+.
 
 ```bash
 pip install git+https://github.com/davinci-air/tlogcheck.git
