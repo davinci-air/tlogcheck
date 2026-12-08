@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+reports/
+
+# keep real flight logs out of the repo; only synthetic samples in examples/ are tracked
+*.tlog
+*.bin
+!examples/*.tlog
